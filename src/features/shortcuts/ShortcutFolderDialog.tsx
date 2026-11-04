@@ -8,7 +8,12 @@ export function ShortcutFolderDialog({ title, children, onClose }: { title: stri
     return () => dialog?.close();
   }, []);
   return <dialog ref={ref} className="shortcut-folder-dialog" aria-labelledby="shortcut-folder-title"
-    onCancel={(event) => { event.preventDefault(); onClose(); }}>
+    onCancel={(event) => { event.preventDefault(); onClose(); }}
+    onClick={(event) => {
+      if (event.target !== event.currentTarget) return;
+      const { left, right, top, bottom } = event.currentTarget.getBoundingClientRect();
+      if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) onClose();
+    }}>
     <div className="section-heading"><h2 id="shortcut-folder-title">{title}</h2>
       <button type="button" className="ghost-button" onClick={onClose}>Cerrar</button></div>
     {children}

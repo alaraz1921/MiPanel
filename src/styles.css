@@ -168,8 +168,10 @@ h1 { margin: 10px 0 24px; font-size: clamp(1.9rem, 4vw, 3.7rem); line-height: 1.
 .background-settings { display: grid; gap: 16px; padding: 22px; }
 .background-settings h3 { margin: 4px 0 0; font-size: 1.25rem; }
 .background-preview { display: grid; place-items: center; aspect-ratio: 16 / 7; border: 1px dashed var(--line); border-radius: 14px; background-color: #0f141c; color: var(--muted); background-position: center; background-size: cover; }
-.background-file-button { display: inline-flex; justify-content: center; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: rgba(255,255,255,.035); color: #dbe3ed; cursor: pointer; }
-.background-file-button input { position: absolute; width: 1px; height: 1px; overflow: hidden; opacity: 0; }
+.background-file-field { display: grid; gap: 8px; color: #263245; font-size: .9rem; }
+.background-file-field input { width: 100%; max-width: 100%; color: #263245; }
+.background-file-field input::file-selector-button { margin-right: 12px; border: 1px solid rgba(67,88,115,.3); border-radius: 12px; padding: 10px 12px; background: rgba(255,255,255,.85); color: #263245; cursor: pointer; }
+.background-file-field input:focus-visible { outline: 2px solid #274f8c; outline-offset: 2px; }
 .settings-help { margin: -7px 0 0; color: var(--muted); font-size: .78rem; }
 .background-dialog-actions { align-items: center; }
 .dialog-action-spacer { flex: 1; }

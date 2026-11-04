@@ -71,8 +71,8 @@ export function BackgroundSettings({ value, onSave }: BackgroundSettingsProps) {
           {!draft && <span>Sin imagen</span>}
         </div>
 
-        <label className="background-file-button">
-          <span>Seleccionar imagen</span>
+        <label className="background-file-field">
+          Seleccionar imagen de fondo
           <input type="file" accept="image/*" onChange={selectImage} />
         </label>
         <p className="settings-help">La imagen se guarda únicamente en este navegador. Tamaño máximo: 4 MB.</p>

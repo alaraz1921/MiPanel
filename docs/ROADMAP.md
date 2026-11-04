@@ -93,6 +93,7 @@
 - [ ] Vistas semanal y agenda, filtros, búsqueda y personalización avanzada.
 - [x] Importación/exportación de accesos, iconos, fondo y selecciones mediante JSON versionado, con vista previa, confirmación y recuperación ante errores de almacenamiento.
 - [x] Página de configuración con copias, fondo, cuentas Microsoft/Google y selección de calendarios; sin modal de ajustes ni botón de fondo en el inicio.
+- [x] Mostrar claramente el selector de imagen de fondo en configuración y cerrar las carpetas de accesos al pulsar fuera del cuadro.
 
 ## Fase 5 — Sincronización propia opcional
 

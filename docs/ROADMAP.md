@@ -113,6 +113,7 @@
 - [x] Añadir adaptador frontend con fallback MSAL durante la transición.
 - [x] Verificar persistencia de sesión al cerrar y abrir el navegador.
 - [x] Restaurar Microsoft sin exigir tokens Azure en el navegador, proteger el vault frente a sesiones antiguas/Google y diferenciar errores de renovación.
+- [x] Documentar la rotación del secreto de Microsoft Entra en Supabase Auth y Edge Functions, con verificación de la reconexión desde MiPanel.
 - [ ] Reutilizar el backend desde el empaquetado Chromium.
 
 Electron, Tauri, PWA, Firefox y Safari no forman parte del roadmap actual.

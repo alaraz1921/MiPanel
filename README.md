@@ -122,6 +122,9 @@ reales se realiza aparte.
 
 ## Microsoft To Do — configuración
 
+Para renovar el secreto de Microsoft Entra antes de que caduque, sigue los
+[pasos de rotación en Supabase](docs/VAULT_MICROSOFT_SUPABASE.md#rotar-el-secreto-de-microsoft-entra).
+
 La integración usa Supabase Auth con Azure cuando `VITE_SUPABASE_URL` y
 `VITE_SUPABASE_ANON_KEY` están configuradas. MSAL Browser se conserva como
 fallback local. El permiso delegado `Tasks.ReadWrite` es necesario para editar
